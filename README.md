@@ -1,4 +1,6 @@
-# Hi there 👋, I'm Minh (m1nhb1ee)
+# Hi, I'm Minh 👋
+
+### AI Engineer | Deep Learning · LLM Systems · MLOps
 
 > *"I treat AI as production craft, not a black box."*
 
@@ -6,97 +8,147 @@
 
 ---
 
-# About Me:
+## About Me
 
-- My full name is **Nguyễn Trọng Minh**.
-- My university is **Hanoi University of Science and Technology (HUST)**.
-- Major: **AI Engineer**.
-- Email contact: **minhngtr.b1e@gmail.com**.
-- Currently, I'm working across deep learning, backend services, and cloud deployment. 
+I'm **Nguyễn Trọng Minh**, an AI Engineer at **Hanoi University of Science and Technology (HUST)**, focused on building AI systems that go beyond model experimentation.
 
-# Socials:
+My interests span **Deep Learning, LLM Engineering, and AI Infrastructure**, with an emphasis on understanding model behavior, designing reliable pipelines, and deploying AI solutions into real-world applications.
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/nguyen.minh.429093)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/tron_gminh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/minhb1e)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://www.m1nhb1e.id.vn)
+- **Education:** Hanoi University of Science and Technology (HUST)
+- **Focus:** Deep Learning, LLM Systems, Agentic AI
+- **Engineering:** Model Development, Backend Integration, MLOps
+- **Contact:** minhngtr.b1e@gmail.com
 
-# Tech Stack:
+I value engineering fundamentals, reproducible experiments, and systems whose behavior can be understood, evaluated, and improved.
 
-**Languages**
+## Socials
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nguyen.minh.429093)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tron_gminh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/minhb1e)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.m1nhb1e.id.vn)
 
-**Deep Learning & ML**
+---
 
+## Technical Stack
+
+**AI / Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**LLM · RAG · Agents**
+**LLM Engineering & Agentic Systems**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-FF6B6B?style=flat-square)
 
-**Serving & MLOps**
+**Model Serving & MLOps**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-FF6B6B?style=flat-square)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-
-**Infra · Cloud · DevOps**
-
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 
-**Data & Backend**
+**Backend & Data Engineering**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
+**Cloud & Development**
 
-
----
-
-# Selected Projects
-
-- **[SARa](https://github.com/m1nhb1ee/SARa):** A radiology training stack for medical students. Integrates a multi-modal agent on **MedGemma 4B** with a Django, DRF, and Supabase backend to handle cases, forms, and strict context separation.
-- **[SnakeNet](https://github.com/m1nhb1ee/snakenet):** Custom snake detector programmed from a clean PyTorch codebase. Built with FPN, CBAM, ASPP, and multi-scale heads (CIoU + Focal Loss) to understand every layer—not just the leaderboard.
-- **[DeDe](https://github.com/m1nhb1ee/dede):** Evaluates Vietnamese depression-severity cues from social-style text using **MentalRoBERTa** with LoRA adaptation for clearer failure modes in low-resource environments.
-- **[Bunik](https://github.com/m1nhb1ee/bunik):** Admissions pipeline and advising layer. Uses PostgreSQL + Django so the policy layer remains explicitly inspectable instead of being hidden behind pure prompts.
-- **[HustDerm](https://github.com/m1nhb1ee/navHustDerm):** Desktop skincare assistant that crawls SKUs, stores them in MongoDB, and grounds LLM answers on live inventory (JavaFX + Python).
-- **[Traffic-Signs Classification](https://www.kaggle.com/code/duckool/final-hanh):** Vietnamese traffic-sign classifier fine-tuning VGG16 with OpenCV preprocessing. Emphasizes honest metrics on a regional label set.
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
-# Experience
+## Selected Projects
 
-**Frontend & AI Engineer Intern | AVT Software** *(2025)*
-- Developed and shipped production React.js features in an Agile delivery loop.
-- Integrated LLM APIs into client-facing products and contributed to the overall AI pipeline design.
+### [SARa](https://github.com/m1nhb1ee/SARa)
+**Multimodal AI · Medical AI · Agentic Systems**
 
-**AI Engineer Intern | Vin Smart Future** *(2026 - Present)*
-- Developed the frontend UI for a travel recommendation OTA chatbot.
-- Handled data curation and preprocessing to empower the LLM with accurate, domain-specific travel data.
+A radiology training platform designed for medical students.
+
+- Integrated a multimodal agent powered by MedGemma 4B.
+- Built the backend using Django, Django REST Framework, and Supabase.
+- Designed case management, structured forms, and strict context separation.
+
+### [SnakeNet](https://github.com/m1nhb1ee/snakenet)
+**Computer Vision · Object Detection · PyTorch**
+
+A custom snake detection system built from a clean PyTorch codebase.
+
+- Designed a detection architecture integrating FPN, CBAM, ASPP, and multi-scale detection heads.
+- Implemented CIoU and Focal Loss for bounding box regression and objectness learning.
+- Focused on understanding architectural decisions, training dynamics, and detection behavior.
+
+### [DeDe](https://github.com/m1nhb1ee/dede)
+**NLP · Transformer Fine-tuning · Parameter-Efficient Learning**
+
+A Vietnamese depression-severity assessment system based on social-style text.
+
+- Fine-tuned MentalRoBERTa using LoRA.
+- Explored multi-layer feature aggregation and multi-sample dropout.
+- Focused on model evaluation and failure analysis in low-resource NLP settings.
+
+### [Bunik](https://github.com/m1nhb1ee/bunik)
+**Backend Engineering · Data Modeling · Decision Systems**
+
+An admissions and academic advising platform.
+
+- Built the backend around Django and PostgreSQL.
+- Designed an explicit policy layer for inspectable and maintainable admission logic.
+- Prioritized structured data and deterministic decision-making over prompt-only workflows.
+
+### [Traffic-Signs Classification](https://www.kaggle.com/code/duckool/final-hanh)
+**Computer Vision · Transfer Learning**
+
+A Vietnamese traffic-sign classification system.
+
+- Fine-tuned VGG16 for regional traffic-sign recognition.
+- Applied OpenCV-based image preprocessing.
+- Focused on classification performance across a localized label set.
 
 ---
+
+## Experience
+
+**AI Engineer Intern | Vin Smart Future**  
+*2026 – Present*
+
+- Developed frontend interfaces for a travel recommendation OTA chatbot.
+- Curated and preprocessed domain-specific travel data to improve LLM context quality.
+- Contributed to the integration of data pipelines and LLM-powered application workflows.
+
+**Frontend & AI Engineer Intern | AVT Software**  
+*2025*
+
+- Developed and shipped production React.js features within an Agile development workflow.
+- Integrated LLM APIs into client-facing applications.
+- Contributed to AI pipeline design and frontend-backend integration.
+
+---
+
+## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=m1nhb1ee&show_icons=true&bg_color=2B261F&title_color=E8D8B8&text_color=F5E6C8&icon_color=D4A373&hide_border=true&border_radius=15" alt="GitHub Stats" />
+</p>
+
+<p align="center">
+  <i>Building, experimenting, and engineering AI systems — one layer at a time.</i>
 </p>
